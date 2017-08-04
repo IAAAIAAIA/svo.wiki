@@ -1,0 +1,1 @@
+This is an open sourced python implementation of the Semi-Direct Visual Odometry system
